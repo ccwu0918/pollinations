@@ -29,9 +29,9 @@
     "dotenv": "^16.3.1",
     "eventsource": "^2.0.2",
     "exiftool-vendored": "^28.2.1",
-    "fastify": "^4.17.0",
+    "fastify": "^5.7.3",
     "file-type": "^19.4.0",
-    "form-data": "^4.0.0",
+    "form-data": "^4.0.5",
     "install": "^0.13.0",
     "jimp": "^0.16.2",
     "lodash.memoize": "^4.1.2",
@@ -49,10 +49,10 @@
     "urldecode": "^1.0.1"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "^1.1.0",
-    "esbuild": "^0.15.18",
-    "express": "^4.21.2",
+    "@vitest/coverage-v8": "^4.0.18",
+    "esbuild": "^0.27.3",
+    "express": "^4.22.1",
     "supertest": "^6.3.3",
-    "vitest": "^1.6.0"
+    "vitest": "^4.0.18"
   }
 }
